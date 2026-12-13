@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wander Georgia | კონტაქტი</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="მთავარი ნავიგაცია">
+      <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Wander Georgia</span></a>
+      <input class="nav-check" id="nav-check" type="checkbox">
+      <label class="nav-toggle" for="nav-check" aria-label="მენიუს გახსნა"><span></span><span></span><span></span></label>
+      <div class="nav-menu" id="nav-menu">
+        <a href="index.html">მთავარი</a><a href="about.html">ჩვენს შესახებ</a><a href="packages.html">ტურები</a><a class="active" href="contact.html">კონტაქტი</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero compact"><div class="container"><p class="eyebrow">მოგვწერე</p><h1>დაგეგმოთ ერთად</h1></div></section>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>გსურს მოგზაურობა, რომელიც შენზეა მორგებული?</h2>
+          <p>შეავსე ფორმა და ჩვენი კონსულტანტი დაგიკავშირდება 24 საათში.</p>
+          <div class="contact-item"><span>ტელეფონი</span><a href="tel:+995555000000">+995 555 000 000</a></div>
+          <div class="contact-item"><span>ელფოსტა</span><a href="mailto:hello@wander.ge">hello@wander.ge</a></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label>სახელი და გვარი<input type="text" name="name" required minlength="2" placeholder="მაგ. ნინო ბერიძე"></label>
+            <label>ელფოსტა<input type="email" name="email" required placeholder="name@example.com"></label>
+          </div>
+          <label>ტელეფონი<input type="tel" name="phone" required pattern="[0-9+ ()-]{9,}" placeholder="+995 555 000 000"></label>
+          <label>აირჩიე მიმართულება
+            <select name="destination" required><option value="">აირჩიე ტური</option><option>ყაზბეგი და თრუსო</option><option>ბათუმი და გონიო</option><option>ბორჯომი და ბაკურიანი</option><option>სვანეთი</option><option>ინდივიდუალური მარშრუტი</option></select>
+          </label>
+          <label>შეტყობინება<textarea name="message" required minlength="10" rows="5" placeholder="მიუთითე თარიღები, სტუმრების რაოდენობა და სურვილები"></textarea></label>
+          <label class="checkbox"><input type="checkbox" name="consent" required><span>ვეთანხმები პირადი მონაცემების დამუშავებას</span></label>
+          <button class="button button-dark" type="submit">გაგზავნა</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">W</span><span>Wander Georgia</span></a><p>გზები, რომლებიც მოგონებად იქცევა.</p></div><div><span class="footer-label">გვერდები</span><a href="about.html">ჩვენს შესახებ</a><a href="packages.html">ტურები</a><a href="contact.html">კონტაქტი</a></div><div><span class="footer-label">კონტაქტი</span><a href="tel:+995555000000">+995 555 000 000</a><a href="mailto:hello@wander.ge">hello@wander.ge</a></div></div></footer>
+</body>
+</html>
